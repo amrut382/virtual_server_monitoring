@@ -1,0 +1,11 @@
+{
+  "total_servers": 100,
+  "total_performance_records": 5000,
+  "avg_cpu_usage": 45.091152,
+  "avg_memory_usage": 60.52168,
+  "avg_disk_usage": 39.98073,
+  "avg_response_time": 49.665506,
+  "avg_performance_score": 58.686685479999994,
+  "critical_servers": 54,
+  "excellent_servers": 2
+}

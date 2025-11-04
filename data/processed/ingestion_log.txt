@@ -1,0 +1,5 @@
+[2025-09-11 07:59:54.128499] INFO: Data ingestion pipeline started
+[2025-09-11 07:59:54.128552] INFO: Loaded server metadata: 100 records
+[2025-09-11 07:59:54.128558] INFO: Loaded Station 1 performance data: 3000 records
+[2025-09-11 07:59:54.128561] INFO: Loaded Station 2 performance data: 2000 records
+[2025-09-11 07:59:54.128564] INFO: Data ingestion pipeline completed successfully

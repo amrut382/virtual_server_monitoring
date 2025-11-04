@@ -1,0 +1,88 @@
+{
+  "project": "Virtual Server Monitoring and Performance Optimization",
+  "company": "XYZ Corporation",
+  "created_date": "2025-09-10T22:26:12.037521",
+  "architecture": {
+    "data_ingestion": {
+      "source": "Excel files (Server_Metadata, Server_Performance_Station1, Server_Performance_Station2)",
+      "method": "Python-based ETL pipeline",
+      "output": "CSV files in data/processed/"
+    },
+    "data_transformation": {
+      "input": "Processed CSV files",
+      "processes": [
+        "Data cleaning and null value handling",
+        "Derived metrics calculation",
+        "Data enrichment with metadata",
+        "Performance score calculation",
+        "Resource efficiency metrics"
+      ],
+      "output": "SQLite database with structured data"
+    },
+    "data_storage": {
+      "database": "SQLite (server_monitoring.db)",
+      "tables": [
+        "server_performance",
+        "server_metadata",
+        "server_summary"
+      ]
+    },
+    "visualization": {
+      "tool": "Power BI",
+      "data_source": "SQLite database",
+      "output": "Interactive dashboard with KPIs"
+    }
+  },
+  "data_model": {
+    "entities": [
+      {
+        "name": "Server",
+        "attributes": [
+          "Server_ID",
+          "Server_Name",
+          "Cluster",
+          "Location",
+          "OS_Type",
+          "Instance_Size"
+        ]
+      },
+      {
+        "name": "Performance_Metrics",
+        "attributes": [
+          "CPU_Usage_Percent",
+          "Memory_Usage_Percent",
+          "Disk_Usage_Percent",
+          "Response_Time_ms"
+        ]
+      },
+      {
+        "name": "Derived_Metrics",
+        "attributes": [
+          "Performance_Score",
+          "Resource_Efficiency",
+          "Performance_Status",
+          "Resource_Status"
+        ]
+      }
+    ]
+  },
+  "assumptions": [
+    "Performance metrics are captured every hour",
+    "Null values in network and disk I/O are intentional",
+    "Server metadata is static and doesn't change frequently",
+    "Performance thresholds: CPU/Memory/Disk > 90% = Critical",
+    "Response time > 1000ms = Performance issue"
+  ],
+  "data_cleaning_strategy": [
+    "Null values in network metrics filled with median values",
+    "Outliers in performance metrics capped at 0-100% range",
+    "Duplicate records removed",
+    "Data consistency validated across datasets"
+  ],
+  "transformation_logic": [
+    "Performance Score = (CPU*0.3 + Memory*0.3 + Disk*0.2 + (100-ResponseTime/10)*0.2)",
+    "Resource Efficiency = ((100-CPU)*0.4 + (100-Memory)*0.4 + (100-Disk)*0.2) / 100",
+    "Performance Status: Critical(<40), Poor(40-70), Good(70-85), Excellent(85-100)",
+    "Resource Status: Overloaded(<0.3), High(0.3-0.6), Moderate(0.6-0.8), Low(0.8-1.0)"
+  ]
+}

@@ -1,0 +1,101 @@
+Server_ID,Server_Name,Cluster,Location,OS_Type,Instance_Size,CPU_Cores,Memory_GB,Storage_GB,Admin_First_Name,Admin_Last_Name,Admin_Email,Admin_Phone,Deployment_Date,Status
+SERVER_001,VM-001,Cluster_2,US-East,RHEL 8,Large,8,16,500,Sarah,Brown,sarah.brown@xyzcorp.com,+1-954-204-9935,2025-06-28,Active
+SERVER_002,VM-002,Cluster_1,US-East,Windows Server 2019,Medium,4,8,250,Sarah,Rodriguez,sarah.rodriguez@techcorp.com,+1-227-674-4257,2024-09-13,Active
+SERVER_003,VM-003,Cluster_7,US-West,Ubuntu 22.04,XXLarge,32,64,2000,David,Smith,david.smith@xyzcorp.com,+1-914-532-6574,2025-03-22,Active
+SERVER_004,VM-004,Cluster_6,US-East,Windows Server 2019,XLarge,16,32,1000,Jane,Garcia,jane.garcia@neostats.com,+1-818-370-1711,2024-12-19,Active
+SERVER_005,VM-005,Cluster_7,US-East,CentOS 7,Large,8,16,500,Emma,Garcia,emma.garcia@techcorp.com,+1-396-821-2139,2025-07-19,Active
+SERVER_006,VM-006,Cluster_5,US-East,Windows Server 2022,Small,2,4,100,Chris,Jones,chris.jones@neostats.com,+1-850-954-6977,2025-05-20,Active
+SERVER_007,VM-007,Cluster_4,EU-Central,RHEL 8,Small,2,4,100,Emma,Williams,emma.williams@techcorp.com,+1-946-350-3677,2024-12-18,Active
+SERVER_008,VM-008,Cluster_9,US-West,RHEL 8,Large,8,16,500,John,Brown,john.brown@xyzcorp.com,+1-523-510-5386,2025-07-09,Active
+SERVER_009,VM-009,Cluster_10,EU-Central,Windows Server 2022,XLarge,16,32,1000,Chris,Davis,chris.davis@xyzcorp.com,+1-471-242-5040,2024-10-28,Active
+SERVER_010,VM-010,Cluster_10,Asia-Pacific,CentOS 7,XLarge,16,32,1000,Lisa,Brown,lisa.brown@xyzcorp.com,+1-721-605-2489,2025-07-18,Maintenance
+SERVER_011,VM-011,Cluster_3,US-West,RHEL 8,XLarge,16,32,1000,Emma,Johnson,emma.johnson@neostats.com,+1-590-710-8668,2024-11-14,Active
+SERVER_012,VM-012,Cluster_9,US-East,RHEL 8,Small,2,4,100,Tom,Jones,tom.jones@techcorp.com,+1-548-214-5808,2025-01-01,Active
+SERVER_013,VM-013,Cluster_1,EU-Central,CentOS 7,Medium,4,8,250,Tom,Johnson,tom.johnson@techcorp.com,+1-505-961-9317,2024-10-04,Active
+SERVER_014,VM-014,Cluster_6,US-West,CentOS 7,XXLarge,32,64,2000,John,Martinez,john.martinez@neostats.com,+1-700-119-2832,2025-02-07,Maintenance
+SERVER_015,VM-015,Cluster_5,US-West,Windows Server 2019,Medium,4,8,250,Emma,Johnson,emma.johnson@xyzcorp.com,+1-949-597-2133,2024-11-12,Active
+SERVER_016,VM-016,Cluster_3,Asia-Pacific,CentOS 7,Medium,4,8,250,David,Rodriguez,david.rodriguez@techcorp.com,+1-633-316-9835,2025-05-01,Active
+SERVER_017,VM-017,Cluster_7,EU-Central,Ubuntu 22.04,XXLarge,32,64,2000,Amy,Johnson,amy.johnson@xyzcorp.com,+1-430-165-6539,2025-08-01,Active
+SERVER_018,VM-018,Cluster_4,Canada-Central,Windows Server 2022,Small,2,4,100,Jane,Smith,jane.smith@xyzcorp.com,+1-269-132-6413,2025-07-06,Active
+SERVER_019,VM-019,Cluster_5,Asia-Pacific,Windows Server 2022,XXLarge,32,64,2000,Mike,Martinez,mike.martinez@techcorp.com,+1-684-348-8749,2025-01-15,Active
+SERVER_020,VM-020,Cluster_2,Asia-Pacific,Ubuntu 20.04,XLarge,16,32,1000,Chris,Davis,chris.davis@techcorp.com,+1-255-789-2612,2025-07-11,Active
+SERVER_021,VM-021,Cluster_6,US-East,Windows Server 2022,Medium,4,8,250,Sarah,Rodriguez,sarah.rodriguez@neostats.com,+1-343-532-4006,2025-03-22,Active
+SERVER_022,VM-022,Cluster_2,Asia-Pacific,CentOS 7,Small,2,4,100,John,Rodriguez,john.rodriguez@xyzcorp.com,+1-295-871-4872,2025-05-18,Active
+SERVER_023,VM-023,Cluster_8,US-West,Ubuntu 22.04,Small,2,4,100,Mike,Miller,mike.miller@xyzcorp.com,+1-599-371-8454,2025-03-18,Active
+SERVER_024,VM-024,Cluster_9,Asia-Pacific,Windows Server 2022,Medium,4,8,250,David,Brown,david.brown@xyzcorp.com,+1-793-853-9883,2025-07-11,Active
+SERVER_025,VM-025,Cluster_1,US-East,CentOS 7,XLarge,16,32,1000,Tom,Rodriguez,tom.rodriguez@xyzcorp.com,+1-258-620-2312,2025-05-08,Active
+SERVER_026,VM-026,Cluster_2,US-West,Ubuntu 22.04,Small,2,4,100,Emma,Brown,emma.brown@techcorp.com,+1-808-140-2343,2025-01-09,Active
+SERVER_027,VM-027,Cluster_10,Canada-Central,Ubuntu 20.04,Large,8,16,500,Sarah,Garcia,sarah.garcia@xyzcorp.com,+1-471-505-3144,2024-09-15,Active
+SERVER_028,VM-028,Cluster_6,US-East,Windows Server 2019,XLarge,16,32,1000,Emma,Martinez,emma.martinez@xyzcorp.com,+1-275-650-4492,2024-11-25,Active
+SERVER_029,VM-029,Cluster_6,US-East,Windows Server 2022,Large,8,16,500,David,Williams,david.williams@neostats.com,+1-756-820-5956,2024-10-02,Decommissioned
+SERVER_030,VM-030,Cluster_9,US-East,RHEL 8,XXLarge,32,64,2000,David,Johnson,david.johnson@xyzcorp.com,+1-470-218-2753,2024-11-01,Active
+SERVER_031,VM-031,Cluster_5,Canada-Central,Windows Server 2022,Large,8,16,500,Sarah,Jones,sarah.jones@techcorp.com,+1-700-357-1832,2025-06-25,Active
+SERVER_032,VM-032,Cluster_5,US-East,Windows Server 2019,Large,8,16,500,Mike,Jones,mike.jones@xyzcorp.com,+1-959-552-8007,2024-10-28,Active
+SERVER_033,VM-033,Cluster_2,US-West,CentOS 7,Small,2,4,100,Lisa,Martinez,lisa.martinez@techcorp.com,+1-351-540-3088,2025-07-21,Active
+SERVER_034,VM-034,Cluster_1,EU-Central,Windows Server 2022,Medium,4,8,250,Jane,Garcia,jane.garcia@techcorp.com,+1-616-735-3532,2025-04-12,Maintenance
+SERVER_035,VM-035,Cluster_3,Asia-Pacific,Windows Server 2019,Medium,4,8,250,Lisa,Miller,lisa.miller@techcorp.com,+1-952-930-5065,2025-03-28,Active
+SERVER_036,VM-036,Cluster_2,Asia-Pacific,Windows Server 2019,XLarge,16,32,1000,Sarah,Brown,sarah.brown@neostats.com,+1-558-412-4728,2025-04-19,Active
+SERVER_037,VM-037,Cluster_4,Asia-Pacific,Ubuntu 20.04,Large,8,16,500,Jane,Jones,jane.jones@neostats.com,+1-856-621-7548,2024-11-10,Active
+SERVER_038,VM-038,Cluster_1,US-East,Ubuntu 20.04,Medium,4,8,250,Emma,Jones,emma.jones@xyzcorp.com,+1-311-710-8119,2025-02-16,Active
+SERVER_039,VM-039,Cluster_6,Asia-Pacific,CentOS 7,XXLarge,32,64,2000,Jane,Miller,jane.miller@techcorp.com,+1-394-360-1727,2024-12-31,Active
+SERVER_040,VM-040,Cluster_9,US-West,Ubuntu 20.04,XLarge,16,32,1000,Jane,Garcia,jane.garcia@techcorp.com,+1-521-779-3041,2025-03-11,Active
+SERVER_041,VM-041,Cluster_7,EU-Central,Ubuntu 22.04,Large,8,16,500,Tom,Williams,tom.williams@xyzcorp.com,+1-630-780-7211,2025-05-14,Active
+SERVER_042,VM-042,Cluster_5,Asia-Pacific,CentOS 7,Small,2,4,100,David,Jones,david.jones@xyzcorp.com,+1-640-904-6279,2024-12-16,Active
+SERVER_043,VM-043,Cluster_4,Canada-Central,Ubuntu 22.04,Medium,4,8,250,Jane,Jones,jane.jones@techcorp.com,+1-879-748-6491,2025-06-25,Active
+SERVER_044,VM-044,Cluster_4,EU-Central,Windows Server 2022,Medium,4,8,250,Mike,Smith,mike.smith@xyzcorp.com,+1-450-586-2193,2024-12-21,Active
+SERVER_045,VM-045,Cluster_10,US-West,RHEL 8,XLarge,16,32,1000,Amy,Miller,amy.miller@xyzcorp.com,+1-351-771-1090,2025-06-18,Active
+SERVER_046,VM-046,Cluster_4,US-West,RHEL 8,XXLarge,32,64,2000,Amy,Smith,amy.smith@techcorp.com,+1-455-968-2988,2024-12-21,Active
+SERVER_047,VM-047,Cluster_8,Canada-Central,CentOS 7,XXLarge,32,64,2000,Lisa,Davis,lisa.davis@techcorp.com,+1-936-616-7991,2024-11-04,Active
+SERVER_048,VM-048,Cluster_3,Asia-Pacific,Ubuntu 22.04,Large,8,16,500,Sarah,Jones,sarah.jones@techcorp.com,+1-696-741-4919,2025-03-24,Active
+SERVER_049,VM-049,Cluster_5,US-West,Ubuntu 20.04,Large,8,16,500,Lisa,Rodriguez,lisa.rodriguez@xyzcorp.com,+1-341-254-4788,2025-01-27,Active
+SERVER_050,VM-050,Cluster_4,US-East,Ubuntu 22.04,XLarge,16,32,1000,Lisa,Rodriguez,lisa.rodriguez@neostats.com,+1-625-163-4388,2025-01-08,Active
+SERVER_051,VM-051,Cluster_10,US-East,CentOS 7,XLarge,16,32,1000,Amy,Smith,amy.smith@neostats.com,+1-505-871-7389,2025-01-09,Active
+SERVER_052,VM-052,Cluster_9,Canada-Central,Windows Server 2022,XLarge,16,32,1000,Sarah,Jones,sarah.jones@neostats.com,+1-697-129-7371,2025-02-20,Active
+SERVER_053,VM-053,Cluster_7,US-West,Ubuntu 22.04,Medium,4,8,250,Emma,Rodriguez,emma.rodriguez@xyzcorp.com,+1-603-706-1444,2025-06-30,Active
+SERVER_054,VM-054,Cluster_3,Asia-Pacific,Windows Server 2022,Small,2,4,100,David,Miller,david.miller@neostats.com,+1-416-565-6355,2025-02-20,Active
+SERVER_055,VM-055,Cluster_7,EU-Central,Ubuntu 22.04,Large,8,16,500,Jane,Davis,jane.davis@xyzcorp.com,+1-967-652-1853,2025-02-13,Active
+SERVER_056,VM-056,Cluster_2,US-East,Windows Server 2019,Medium,4,8,250,Sarah,Smith,sarah.smith@techcorp.com,+1-356-344-3068,2024-12-12,Active
+SERVER_057,VM-057,Cluster_10,US-West,Ubuntu 22.04,Large,8,16,500,Lisa,Williams,lisa.williams@techcorp.com,+1-821-865-2876,2025-05-20,Decommissioned
+SERVER_058,VM-058,Cluster_2,Canada-Central,Windows Server 2019,Large,8,16,500,Emma,Miller,emma.miller@neostats.com,+1-932-303-2245,2024-10-12,Active
+SERVER_059,VM-059,Cluster_4,US-East,RHEL 8,Large,8,16,500,Emma,Johnson,emma.johnson@techcorp.com,+1-242-455-9728,2025-01-04,Active
+SERVER_060,VM-060,Cluster_2,Canada-Central,RHEL 8,Large,8,16,500,John,Miller,john.miller@neostats.com,+1-308-543-6934,2024-09-20,Maintenance
+SERVER_061,VM-061,Cluster_8,US-West,Ubuntu 22.04,Medium,4,8,250,Tom,Jones,tom.jones@techcorp.com,+1-751-893-8921,2024-12-16,Active
+SERVER_062,VM-062,Cluster_10,EU-Central,Ubuntu 20.04,Medium,4,8,250,Jane,Jones,jane.jones@neostats.com,+1-449-868-8613,2024-10-24,Active
+SERVER_063,VM-063,Cluster_7,EU-Central,Windows Server 2019,XLarge,16,32,1000,Lisa,Williams,lisa.williams@neostats.com,+1-417-463-5232,2025-02-18,Active
+SERVER_064,VM-064,Cluster_10,EU-Central,CentOS 7,Small,2,4,100,Tom,Brown,tom.brown@xyzcorp.com,+1-447-837-7658,2024-12-04,Active
+SERVER_065,VM-065,Cluster_4,Asia-Pacific,RHEL 8,XLarge,16,32,1000,Amy,Smith,amy.smith@xyzcorp.com,+1-501-326-7625,2025-04-09,Active
+SERVER_066,VM-066,Cluster_10,EU-Central,Ubuntu 22.04,XXLarge,32,64,2000,Tom,Garcia,tom.garcia@neostats.com,+1-963-663-6419,2025-02-12,Active
+SERVER_067,VM-067,Cluster_5,EU-Central,Ubuntu 20.04,Medium,4,8,250,Jane,Brown,jane.brown@neostats.com,+1-322-860-9779,2025-05-09,Active
+SERVER_068,VM-068,Cluster_8,EU-Central,RHEL 8,XXLarge,32,64,2000,Tom,Martinez,tom.martinez@neostats.com,+1-302-952-4180,2025-03-13,Active
+SERVER_069,VM-069,Cluster_3,EU-Central,Windows Server 2019,XXLarge,32,64,2000,Mike,Jones,mike.jones@xyzcorp.com,+1-255-666-5786,2025-06-08,Active
+SERVER_070,VM-070,Cluster_8,US-East,Windows Server 2019,XXLarge,32,64,2000,David,Davis,david.davis@neostats.com,+1-651-448-4020,2025-07-16,Active
+SERVER_071,VM-071,Cluster_8,US-East,Windows Server 2019,XLarge,16,32,1000,Amy,Johnson,amy.johnson@techcorp.com,+1-844-802-1878,2025-05-26,Active
+SERVER_072,VM-072,Cluster_10,EU-Central,Windows Server 2019,Medium,4,8,250,Jane,Rodriguez,jane.rodriguez@neostats.com,+1-820-710-4697,2024-11-17,Active
+SERVER_073,VM-073,Cluster_8,EU-Central,CentOS 7,XLarge,16,32,1000,David,Martinez,david.martinez@techcorp.com,+1-261-724-2625,2025-04-27,Active
+SERVER_074,VM-074,Cluster_5,US-East,Windows Server 2022,Medium,4,8,250,Mike,Rodriguez,mike.rodriguez@xyzcorp.com,+1-360-102-7693,2024-12-24,Active
+SERVER_075,VM-075,Cluster_8,EU-Central,Windows Server 2019,Medium,4,8,250,David,Jones,david.jones@techcorp.com,+1-664-172-4824,2025-03-29,Active
+SERVER_076,VM-076,Cluster_10,US-West,Ubuntu 22.04,Small,2,4,100,Tom,Brown,tom.brown@techcorp.com,+1-352-372-3330,2025-07-06,Active
+SERVER_077,VM-077,Cluster_5,Canada-Central,RHEL 8,XXLarge,32,64,2000,David,Davis,david.davis@xyzcorp.com,+1-679-805-5982,2025-01-17,Maintenance
+SERVER_078,VM-078,Cluster_9,Canada-Central,Ubuntu 22.04,XLarge,16,32,1000,Jane,Martinez,jane.martinez@xyzcorp.com,+1-642-852-6280,2024-10-06,Active
+SERVER_079,VM-079,Cluster_2,US-West,RHEL 8,XXLarge,32,64,2000,Emma,Smith,emma.smith@techcorp.com,+1-475-690-1659,2025-05-14,Active
+SERVER_080,VM-080,Cluster_8,EU-Central,Windows Server 2022,XXLarge,32,64,2000,Chris,Davis,chris.davis@xyzcorp.com,+1-681-456-7690,2025-02-22,Active
+SERVER_081,VM-081,Cluster_2,US-West,Ubuntu 20.04,XLarge,16,32,1000,Amy,Jones,amy.jones@techcorp.com,+1-610-933-1601,2024-12-22,Active
+SERVER_082,VM-082,Cluster_5,EU-Central,Windows Server 2019,XLarge,16,32,1000,Tom,Smith,tom.smith@techcorp.com,+1-755-573-7770,2025-07-15,Active
+SERVER_083,VM-083,Cluster_6,Canada-Central,Ubuntu 22.04,XLarge,16,32,1000,John,Brown,john.brown@neostats.com,+1-762-234-5719,2024-12-30,Maintenance
+SERVER_084,VM-084,Cluster_8,US-East,Windows Server 2019,XXLarge,32,64,2000,Sarah,Williams,sarah.williams@neostats.com,+1-764-114-7684,2025-06-25,Active
+SERVER_085,VM-085,Cluster_2,Asia-Pacific,Windows Server 2019,Medium,4,8,250,Amy,Jones,amy.jones@techcorp.com,+1-922-379-7807,2024-12-07,Decommissioned
+SERVER_086,VM-086,Cluster_4,Asia-Pacific,CentOS 7,Medium,4,8,250,Chris,Brown,chris.brown@techcorp.com,+1-720-864-3236,2025-07-07,Active
+SERVER_087,VM-087,Cluster_7,EU-Central,CentOS 7,Large,8,16,500,John,Jones,john.jones@techcorp.com,+1-505-957-9022,2025-05-27,Active
+SERVER_088,VM-088,Cluster_8,EU-Central,Ubuntu 20.04,XXLarge,32,64,2000,Tom,Miller,tom.miller@neostats.com,+1-529-990-4090,2025-04-11,Active
+SERVER_089,VM-089,Cluster_4,Asia-Pacific,Windows Server 2019,Large,8,16,500,Amy,Miller,amy.miller@neostats.com,+1-879-911-3492,2024-12-01,Decommissioned
+SERVER_090,VM-090,Cluster_3,Canada-Central,CentOS 7,Large,8,16,500,Jane,Davis,jane.davis@xyzcorp.com,+1-738-567-1251,2025-05-30,Active
+SERVER_091,VM-091,Cluster_3,US-East,Ubuntu 22.04,Large,8,16,500,Lisa,Martinez,lisa.martinez@techcorp.com,+1-607-765-2315,2025-02-24,Maintenance
+SERVER_092,VM-092,Cluster_9,Asia-Pacific,Ubuntu 20.04,XLarge,16,32,1000,Tom,Smith,tom.smith@techcorp.com,+1-270-340-5708,2025-04-17,Active
+SERVER_093,VM-093,Cluster_7,US-East,RHEL 8,Small,2,4,100,Amy,Williams,amy.williams@techcorp.com,+1-506-129-1753,2025-02-26,Active
+SERVER_094,VM-094,Cluster_5,EU-Central,Ubuntu 20.04,XLarge,16,32,1000,Mike,Brown,mike.brown@techcorp.com,+1-621-679-3950,2025-05-16,Active
+SERVER_095,VM-095,Cluster_10,Asia-Pacific,CentOS 7,Medium,4,8,250,Amy,Martinez,amy.martinez@xyzcorp.com,+1-437-572-5161,2024-12-19,Active
+SERVER_096,VM-096,Cluster_1,Asia-Pacific,Ubuntu 20.04,XXLarge,32,64,2000,Mike,Johnson,mike.johnson@neostats.com,+1-553-701-5901,2024-09-18,Decommissioned
+SERVER_097,VM-097,Cluster_5,Asia-Pacific,Ubuntu 20.04,Medium,4,8,250,Chris,Davis,chris.davis@xyzcorp.com,+1-442-490-6881,2024-10-21,Active
+SERVER_098,VM-098,Cluster_5,US-East,RHEL 8,XLarge,16,32,1000,David,Smith,david.smith@techcorp.com,+1-902-896-1803,2024-10-05,Active
+SERVER_099,VM-099,Cluster_5,US-West,CentOS 7,Large,8,16,500,Sarah,Brown,sarah.brown@techcorp.com,+1-456-794-3240,2024-09-24,Active
+SERVER_100,VM-100,Cluster_1,EU-Central,Ubuntu 22.04,Small,2,4,100,Emma,Garcia,emma.garcia@techcorp.com,+1-334-192-5835,2025-02-25,Active
